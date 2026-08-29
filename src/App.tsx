@@ -22,7 +22,7 @@ function LoadingFallback() {
 function App() {
   return (
     <LabelGuardProvider>
-      <Router>
+      <Router basename={import.meta.env.BASE_URL.replace(/\/$/, '')}>
         <div className="min-h-screen bg-[#050505] text-white overflow-x-hidden">
           <VideoBackground variant="aurora" />
           <Navbar />
